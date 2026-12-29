@@ -1,3 +1,5 @@
+Last updated: 2026-12-11
+
 # مكتبة molecule_vagrant للغة APL
 
 مكتبة molecule_vagrant للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `molecule_vagrant`.
